@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "Federated learning with multilevel differential privacy for lung cancer detection"
+authors:
+  - family-names: Begum
+    given-names: Khadija
+license: MIT
+type: software
+preferred-citation:
+  type: article
+  title: "A Privacy-Preserving Federated Learning Approach with Multilevel Differential Privacy for Lung Cancer Detection"
+  authors:
+    - family-names: Begum
+      given-names: Khadija
+    - family-names: Rashid
+      given-names: Md Mamunur
+    - family-names: Mozumder
+      given-names: Md Ariful Islam
+    - family-names: Joo
+      given-names: Moon-Il
+    - family-names: Kim
+      given-names: Hee-Cheol
+  journal: "Scientific Reports"
+  year: 2026
+  doi: "10.1038/s41598-026-57992-3"

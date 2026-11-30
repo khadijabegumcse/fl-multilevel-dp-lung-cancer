@@ -1,0 +1,19 @@
+[project]
+name = "mldp-fl"
+version = "0.1.0"
+description = "Privacy-preserving federated learning with multilevel differential privacy for lung cancer detection"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Khadija Begum" }]
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["mldp_fl"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = [
+    "ignore:Full backward hook is firing",
+    "ignore:Optimal order is the largest alpha",
+    "ignore:Secure RNG turned off",
+]
